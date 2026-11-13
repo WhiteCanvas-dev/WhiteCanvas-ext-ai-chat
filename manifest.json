@@ -3,7 +3,7 @@
   "name": "AI Chat",
   "description": "左パネルのチャットから自然言語でライブラリを検索・タグ付け・評価する。AI への接続はプロバイダー Extension（claude.provider / openai.provider 等）に委ね、ツールはコアの MCP ツール層を使う。",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": ["ext:call", "mcp:call", "search:query"],
@@ -16,41 +16,52 @@
     "default_prompt_info": {
       "type": "info",
       "label": "既定のシステムプロンプト（変更不可）",
+      "labelKey": "aiChat.settings.default_prompt_info.label",
       "i18nKey": "aiChat.systemPrompt",
       "collapsible": true,
-      "description": "ai-chat が毎回 AI に渡す基本の指示。表示言語（日本語 / 英語）に追従する"
+      "description": "ai-chat が毎回 AI に渡す基本の指示。表示言語（日本語 / 英語）に追従する",
+      "descriptionKey": "aiChat.settings.default_prompt_info.description"
     },
     "use_default_prompt": {
       "type": "boolean",
       "label": "既定のシステムプロンプトを使う",
+      "labelKey": "aiChat.settings.use_default_prompt.label",
       "default": true,
-      "description": "OFF にすると下の追記分だけを渡す（ツールの説明は常に渡る）"
+      "description": "OFF にすると下の追記分だけを渡す（ツールの説明は常に渡る）",
+      "descriptionKey": "aiChat.settings.use_default_prompt.description"
     },
     "system_prompt": {
       "type": "textarea",
       "label": "システムプロンプト（追記分）",
+      "labelKey": "aiChat.settings.system_prompt.label",
       "default": "",
-      "description": "口調や優先するタグ付けの方針などを追記する。既定のプロンプトの後ろに連結される"
+      "description": "口調や優先するタグ付けの方針などを追記する。既定のプロンプトの後ろに連結される",
+      "descriptionKey": "aiChat.settings.system_prompt.description"
     },
     "confirm_writes": {
       "type": "boolean",
       "label": "書き込み（タグ付け・評価・メモ）の前に確認する",
+      "labelKey": "aiChat.settings.confirm_writes.label",
       "default": true
     },
     "send_images": {
       "type": "boolean",
       "label": "選択中のメディアのサムネイルを添付できるようにする",
+      "labelKey": "aiChat.settings.send_images.label",
       "default": true,
-      "description": "有効にすると送信欄に「添付」のチェックが出る。添付したサムネイルは AI プロバイダー（外部サービス）に送られる"
+      "description": "有効にすると送信欄に「添付」のチェックが出る。添付したサムネイルは AI プロバイダー（外部サービス）に送られる",
+      "descriptionKey": "aiChat.settings.send_images.description"
     },
     "max_tool_rounds": {
       "type": "number",
       "label": "1 回の依頼でツールを呼べる最大回数",
+      "labelKey": "aiChat.settings.max_tool_rounds.label",
       "default": 8
     },
     "max_results_shown": {
       "type": "number",
       "label": "検索結果のサムネイル表示数",
+      "labelKey": "aiChat.settings.max_results_shown.label",
       "default": 12
     }
   }

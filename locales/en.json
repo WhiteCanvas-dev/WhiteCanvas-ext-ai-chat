@@ -28,5 +28,16 @@
   "aiChat.maxTokens": "(the output was cut off at the max token limit)",
   "aiChat.noThumb": "no thumbnail",
   "aiChat.empty": "Ask about your library, or request searches, tagging and ratings.",
-  "aiChat.systemPrompt": "You are an assistant built into WhiteCanvas, a media manager for images, videos and archives. You can search, inspect and modify the user's library with the provided tools. Pass search conditions to search_media's query using WhiteCanvas search syntax (tag:name / type:image|video|archive / rating:>=4 / prompt:word / -excluded etc.). When asked to search, report the count and a brief summary and show the exact query you used. For archives (type:archive), get_media returns the contents summary in archive (entry_count / image_count). Before tagging, rating or editing memos, confirm the target with search_media or get_media and then call the matching tool. Answer concisely in the user's language."
+  "aiChat.systemPrompt": "You are an assistant built into WhiteCanvas, a media manager for images, videos and archives. You can search, inspect and modify the user's library with the provided tools. Pass search conditions to search_media's query using WhiteCanvas search syntax (tag:name / type:image|video|archive / rating:>=4 / prompt:word / -excluded etc.). When asked to search, report the count and a brief summary and show the exact query you used. For archives (type:archive), get_media returns the contents summary in archive (entry_count / image_count). Before tagging, rating or editing memos, confirm the target with search_media or get_media and then call the matching tool. Answer concisely in the user's language.",
+  "aiChat.settings.default_prompt_info.label": "Default system prompt (read-only)",
+  "aiChat.settings.default_prompt_info.description": "The base instructions ai-chat sends to the AI every time. Follows the display language (Japanese / English)",
+  "aiChat.settings.use_default_prompt.label": "Use the default system prompt",
+  "aiChat.settings.use_default_prompt.description": "When OFF, only the additions below are sent (the tool descriptions are always sent)",
+  "aiChat.settings.system_prompt.label": "System prompt (additions)",
+  "aiChat.settings.system_prompt.description": "Add instructions such as the tone or a preferred tagging policy. Appended after the default prompt",
+  "aiChat.settings.confirm_writes.label": "Confirm before writing (tags, ratings, memos)",
+  "aiChat.settings.send_images.label": "Allow attaching thumbnails of the selected media",
+  "aiChat.settings.send_images.description": "When ON, an \"Attach\" checkbox appears by the message box. Attached thumbnails are sent to the AI provider (an external service)",
+  "aiChat.settings.max_tool_rounds.label": "Max tool calls per request",
+  "aiChat.settings.max_results_shown.label": "Number of search result thumbnails shown"
 }

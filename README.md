@@ -27,17 +27,17 @@ To show the AI an image, select it in the grid and check "Attach the focused med
 
 ## Settings
 
-Change these under Settings → Extension → AI Chat. The labels are shown in Japanese.
+Change these under Settings → Extension → AI Chat.
 
 | Setting | What it controls | Default |
 |---|---|---|
-| Default system prompt (既定のシステムプロンプト（変更不可）) | Shows the basic instructions sent to the AI every time. Read-only; follows the display language | — |
-| Use the default system prompt (既定のシステムプロンプトを使う) | When off, only your additions are sent (the tool descriptions are always sent) | On |
-| System prompt additions (システムプロンプト（追記分）) | Extra instructions, such as tone or how you like tags added. Added after the default prompt | Empty |
-| Confirm before writing (書き込み（タグ付け・評価・メモ）の前に確認する) | Asks before tagging, rating, or editing memos | On |
-| Allow attaching thumbnails (選択中のメディアのサムネイルを添付できるようにする) | Shows the "Attach" checkbox in the send area | On |
-| Tool call limit (1 回の依頼でツールを呼べる最大回数) | How many times the AI may use its tools for one request before it stops | 8 |
-| Thumbnails shown for results (検索結果のサムネイル表示数) | How many result thumbnails are shown in the chat | 12 |
+| Default system prompt (read-only) | Shows the basic instructions sent to the AI every time. Read-only; follows the display language | — |
+| Use the default system prompt | When off, only your additions are sent (the tool descriptions are always sent) | On |
+| System prompt (additions) | Extra instructions, such as tone or how you like tags added. Added after the default prompt | Empty |
+| Confirm before writing (tags, ratings, memos) | Asks before tagging, rating, or editing memos | On |
+| Allow attaching thumbnails of the selected media | Shows the "Attach" checkbox in the send area | On |
+| Max tool calls per request | How many times the AI may use its tools for one request before it stops | 8 |
+| Number of search result thumbnails shown | How many result thumbnails are shown in the chat | 12 |
 
 The API key and model are set in each provider's settings.
 

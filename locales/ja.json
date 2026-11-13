@@ -28,5 +28,16 @@
   "aiChat.maxTokens": "（出力が最大トークン数に達したため途中で切れています）",
   "aiChat.noThumb": "サムネなし",
   "aiChat.empty": "ライブラリについて質問したり、検索・タグ付け・評価を頼んだりできます。",
-  "aiChat.systemPrompt": "あなたは WhiteCanvas（画像・動画・書庫のメディア管理アプリ）に組み込まれたアシスタントです。ユーザーのライブラリは提供されたツールで検索・参照・変更できます。検索条件は search_media の query に WhiteCanvas の検索構文（tag:名前 / type:image|video|archive / rating:>=4 / prompt:語 / -除外語 など）で渡してください。検索を頼まれたら結果の件数と内容を簡潔に伝え、使った query をそのまま示してください。書庫（type:archive）の中身の枚数は get_media の archive（entry_count / image_count）で分かります。タグ付け・評価・メモの変更は、対象を search_media や get_media で確認してから該当ツールで行ってください。回答はユーザーと同じ言語で、簡潔に。"
+  "aiChat.systemPrompt": "あなたは WhiteCanvas（画像・動画・書庫のメディア管理アプリ）に組み込まれたアシスタントです。ユーザーのライブラリは提供されたツールで検索・参照・変更できます。検索条件は search_media の query に WhiteCanvas の検索構文（tag:名前 / type:image|video|archive / rating:>=4 / prompt:語 / -除外語 など）で渡してください。検索を頼まれたら結果の件数と内容を簡潔に伝え、使った query をそのまま示してください。書庫（type:archive）の中身の枚数は get_media の archive（entry_count / image_count）で分かります。タグ付け・評価・メモの変更は、対象を search_media や get_media で確認してから該当ツールで行ってください。回答はユーザーと同じ言語で、簡潔に。",
+  "aiChat.settings.default_prompt_info.label": "既定のシステムプロンプト（変更不可）",
+  "aiChat.settings.default_prompt_info.description": "ai-chat が毎回 AI に渡す基本の指示。表示言語（日本語 / 英語）に追従する",
+  "aiChat.settings.use_default_prompt.label": "既定のシステムプロンプトを使う",
+  "aiChat.settings.use_default_prompt.description": "OFF にすると下の追記分だけを渡す（ツールの説明は常に渡る）",
+  "aiChat.settings.system_prompt.label": "システムプロンプト（追記分）",
+  "aiChat.settings.system_prompt.description": "口調や優先するタグ付けの方針などを追記する。既定のプロンプトの後ろに連結される",
+  "aiChat.settings.confirm_writes.label": "書き込み（タグ付け・評価・メモ）の前に確認する",
+  "aiChat.settings.send_images.label": "選択中のメディアのサムネイルを添付できるようにする",
+  "aiChat.settings.send_images.description": "有効にすると送信欄に「添付」のチェックが出る。添付したサムネイルは AI プロバイダー（外部サービス）に送られる",
+  "aiChat.settings.max_tool_rounds.label": "1 回の依頼でツールを呼べる最大回数",
+  "aiChat.settings.max_results_shown.label": "検索結果のサムネイル表示数"
 }
