@@ -39,5 +39,6 @@
   "aiChat.settings.send_images.label": "Allow attaching thumbnails of the selected media",
   "aiChat.settings.send_images.description": "When ON, an \"Attach\" checkbox appears by the message box. Attached thumbnails are sent to the AI provider (an external service)",
   "aiChat.settings.max_tool_rounds.label": "Max tool calls per request",
-  "aiChat.settings.max_results_shown.label": "Number of search result thumbnails shown"
+  "aiChat.settings.max_results_shown.label": "Number of search result thumbnails shown",
+  "aiChat.manifest.description": "Search, tag, and rate your library in natural language from a chat in the left panel. Connecting to an AI is left to provider extensions (claude.provider, openai.provider, and others), and the tools are the core's MCP tools."
 }

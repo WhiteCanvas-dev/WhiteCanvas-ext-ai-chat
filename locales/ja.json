@@ -39,5 +39,6 @@
   "aiChat.settings.send_images.label": "選択中のメディアのサムネイルを添付できるようにする",
   "aiChat.settings.send_images.description": "有効にすると送信欄に「添付」のチェックが出る。添付したサムネイルは AI プロバイダー（外部サービス）に送られる",
   "aiChat.settings.max_tool_rounds.label": "1 回の依頼でツールを呼べる最大回数",
-  "aiChat.settings.max_results_shown.label": "検索結果のサムネイル表示数"
+  "aiChat.settings.max_results_shown.label": "検索結果のサムネイル表示数",
+  "aiChat.manifest.description": "左パネルのチャットから自然言語でライブラリを検索・タグ付け・評価する。AI への接続はプロバイダー Extension（claude.provider / openai.provider 等）に委ね、ツールはコアの MCP ツール層を使う。"
 }
