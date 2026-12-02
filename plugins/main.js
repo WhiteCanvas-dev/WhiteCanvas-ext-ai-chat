@@ -11,8 +11,8 @@
 // 1 回の依頼の流れ:
 //   send → history に user を積む → provider.chat（チャンクごとに再描画）→ toolCalls があれば
 //   書き込み系は確認ステップ（pending）→ app.mcp.callTool → 結果を history に積んで再度 chat … を
-//   max_tool_rounds まで繰り返す。search_media の結果はサムネ付きで表示し「サーチ欄に適用」で
-//   app.search.setQuery に渡す
+//   max_tool_rounds まで繰り返す。search_media の結果はサムネ付きで表示し「この条件を新しいタブで開く」で
+//   app.tabs.open に渡す（今のタブの状態を残したまま、条件を何度か試して見比べられるように。T325）
 
 var PANEL_ID = 'ai-chat';
 var STORAGE_KEY = 'state';
@@ -533,7 +533,9 @@ function onApplyQuery(nodeId) {
   var entry = state.log[Number(parts[0])];
   var call = entry && entry.calls ? entry.calls[Number(parts[1])] : null;
   if (!call || !call.search) return;
-  app.search.setQuery(call.search.query);
+  // 新しいタブで開く（T325。以前は今のタブの検索欄に入れていて、開いていたフォルダなどが残ったまま AND で絞られた）。
+  // tag: などはピルになる（本体がクエリを分ける）
+  app.tabs.open({ query: call.search.query });
   pushSystem(t('aiChat.appliedQuery', { query: call.search.query }));
   saveState();
   render();

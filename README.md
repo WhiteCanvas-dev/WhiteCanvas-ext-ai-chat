@@ -9,7 +9,7 @@ Adds a chat to the left panel. Ask in plain words to search your library, add ta
 ## What it does
 
 - Searches your library from a request in your own words, and shows the results as thumbnails
-- Puts the query the AI used into the search bar with "Apply this query to the search bar"
+- Opens the query the AI used in a new tab with "Open this query in a new tab" (`tag:` and similar become pills)
 - Adds and removes tags, sets ratings, and writes memos for you
 - Shows what the AI is about to change and waits for "Run" or "Cancel" before it writes anything
 - Can attach the thumbnail of the focused item to your message, so the AI can see it
