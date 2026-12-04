@@ -1,10 +1,10 @@
 {
   "id": "ai-chat",
   "name": "AI Chat",
-  "description": "左パネルのチャットから自然言語でライブラリを検索・タグ付け・評価する。AI への接続はプロバイダー Extension（claude.provider / openai.provider 等）に委ね、ツールはコアの MCP ツール層を使う。",
+  "description": "チャットで話しかけて、ライブラリを探す・タグを付ける・評価を付ける。AI につなぐ Extension（Claude Provider など）と一緒に使います。",
   "descriptionKey": "aiChat.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": ["ext:call", "mcp:call", "tabs:open"],
